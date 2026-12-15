@@ -1,0 +1,38 @@
+v=0
+o=OvenMediaEngine 101 2 IN IP4 127.0.0.1
+s=-
+t=0 0
+a=group:BUNDLE 0 1
+a=group:LS 0 1
+a=msid-semantic:WMS *
+a=fingerprint:sha-256 D7:81:CF:01:46:FB:2D:93:8E:04:AF:47:76:0A:88:08:FF:73:37:C6:A7:45:0B:31:FE:12:49:DE:A7:E4:1F:3A
+a=ice-options:trickle
+a=ice-pwd:c32d4070c67e9782bea90a9ab46ea838
+a=ice-ufrag:0dfa46c9
+m=video 9 UDP/TLS/RTP/AVPF 100 101
+c=IN IP4 0.0.0.0
+a=sendonly
+a=mid:0
+a=setup:passive
+a=rtcp-mux
+a=rtpmap:100 H264/90000
+a=fmtp:100 packetization-mode=1;profile-level-id=42e01f;level-asymmetry-allowed=1
+a=rtcp-fb:100 nack pli
+a=rtcp-fb:100 transport-cc
+a=rtpmap:101 rtx/90000
+a=fmtp:101 apt=100
+a=ssrc-group:FID 3405679812 3405679813
+a=ssrc:3405679812 cname:ome
+a=ssrc:3405679813 cname:ome
+a=candidate:0 1 UDP 50 192.168.0.200 10000 typ host generation 0
+a=candidate:1 1 TCP 49 192.168.0.200 3478 typ host tcptype passive
+a=end-of-candidates
+m=audio 9 UDP/TLS/RTP/AVPF 110
+c=IN IP4 0.0.0.0
+a=sendonly
+a=mid:1
+a=setup:passive
+a=rtcp-mux
+a=rtpmap:110 OPUS/48000/2
+a=fmtp:110 sprop-stereo=1;stereo=1;minptime=10;useinbandfec=1
+a=ssrc:2847512345 cname:ome

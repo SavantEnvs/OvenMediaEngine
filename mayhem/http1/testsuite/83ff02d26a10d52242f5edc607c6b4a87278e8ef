@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+Server: OvenMediaEngine
+Content-Type: application/vnd.apple.mpegurl
+Content-Length: 4
+Cache-Control: no-cache
+Access-Control-Allow-Origin: *
+
+#EXT

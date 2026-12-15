@@ -1,0 +1,4 @@
+OPTIONS rtsp://192.168.0.10:554/stream1 RTSP/1.0
+CSeq: 1
+User-Agent: OvenMediaEngine
+

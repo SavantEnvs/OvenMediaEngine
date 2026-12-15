@@ -1,0 +1,11 @@
+HTTP/1.1 201 Created
+Content-Type: application/sdp
+Location: /app/stream?session=abc
+ETag: "xyz"
+Transfer-Encoding: chunked
+
+5
+v=0
+
+0
+

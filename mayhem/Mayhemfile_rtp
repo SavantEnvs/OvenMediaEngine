@@ -1,0 +1,9 @@
+project: savantenvs/OvenMediaEngine
+target: rtp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rtp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_rtp
+    libfuzzer: true
+    timeout: 5
